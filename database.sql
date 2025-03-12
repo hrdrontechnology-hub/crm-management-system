@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS leads (id SERIAL PRIMARY KEY, name VARCHAR(120) NOT NULL, email VARCHAR(180), company VARCHAR(160), phone VARCHAR(40), stage VARCHAR(40) NOT NULL DEFAULT 'Lead', value NUMERIC(12,2) DEFAULT 0, owner VARCHAR(120), created_at TIMESTAMPTZ DEFAULT NOW());
+CREATE TABLE IF NOT EXISTS activities (id SERIAL PRIMARY KEY, lead_id INTEGER REFERENCES leads(id) ON DELETE CASCADE, type VARCHAR(40) NOT NULL, note TEXT, created_at TIMESTAMPTZ DEFAULT NOW());
+INSERT INTO leads (name,email,company,stage,value,owner) VALUES ('Aarav Shah','aarav@example.com','Acme','Contacted',25000,'Mehul'),('Riya Patel','riya@example.com','Nova','Proposal Sent',42000,'Mehul'),('Dev Mehta','dev@example.com','Orbit','Closed Won',18000,'Mehul') ON CONFLICT DO NOTHING;
