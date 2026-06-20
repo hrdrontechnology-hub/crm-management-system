@@ -1,3 +1,3 @@
 # CRM Management System
 
-Deal tracking pipeline added.
+Activity logs added.
