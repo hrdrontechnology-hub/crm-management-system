@@ -1,3 +1,3 @@
 # CRM Management System
 
-Client management module added.
+Deal tracking and pipeline added.
