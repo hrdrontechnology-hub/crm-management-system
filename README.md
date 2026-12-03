@@ -1,3 +1,3 @@
 # CRM Management System
 
-Initial setup.
+Client management module added.
